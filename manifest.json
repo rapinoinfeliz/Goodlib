@@ -1,0 +1,40 @@
+{
+   "action": {
+      "default_icon": {
+         "128": "icon128.plasmo.3c1ed2d2.png",
+         "16": "icon16.plasmo.6c567d50.png",
+         "32": "icon32.plasmo.76b92899.png",
+         "48": "icon48.plasmo.aced7582.png",
+         "64": "icon64.plasmo.8bb5e6e0.png"
+      },
+      "default_popup": "popup.html"
+   },
+   "author": "Plasmo Corp. \u003Cfoss@plasmo.com>",
+   "background": {
+      "service_worker": "static/background/index.js"
+   },
+   "content_scripts": [ {
+      "css": [ "content.a67c11aa.css" ],
+      "js": [ "content.06af5f40.js" ],
+      "matches": [ "https://www.goodreads.com/book/*", "https://hardcover.app/*", "https://app.thestorygraph.com/*", "https://www.thestorygraph.com/*", "https://www.babelio.com/livres/*", "https://www.novelupdates.com/series/*" ]
+   } ],
+   "description": "Open books from Goodreads,StoryGraph,Hardcover,Babelio and more in Z-Lib,Anna's Archive,AudiobookBay or GutenBerg in one click.",
+   "host_permissions": [ "https://www.goodreads.com/book/*", "https://hardcover.app/*", "https://app.thestorygraph.com/*", "https://www.thestorygraph.com/*", "https://www.babelio.com/livres/*", "https://www.novelupdates.com/series/*", "https://open-slum.org/*", "https://open-slum.pages.dev/*" ],
+   "icons": {
+      "128": "icon128.plasmo.3c1ed2d2.png",
+      "16": "icon16.plasmo.6c567d50.png",
+      "32": "icon32.plasmo.76b92899.png",
+      "48": "icon48.plasmo.aced7582.png",
+      "64": "icon64.plasmo.8bb5e6e0.png"
+   },
+   "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA9hhlsiXj5hhScCcm4xlOuUcaKKg57eceZQndQMXiINcYB8uFhs+miD/O1OOin5fUKyLgacGvl38JOXgJ2PDQuGNGHNX2Etw7+ttYz3X88umTWWOpxn/sYQf09xPDYIfwd2wG87BzkbBeQmkyOQ9Zz/fx0pxNfYjKeY82BLgZPrxTS2tIf43LPUyqbeKDOUtThiFOz7qegKmBxb15yekqlMeU13lsK+qQsfHi8osUmMVGYlV5YaJsMTRTKq6X0HDqcWm4gKQw0EaNEsgBZ9MQYKBRTRMQtkY4uAZmWU/bnPCI1wXQtBcinAxyzNyjxbD1yLbpY6ZWxxpEAVimuqrAOwIDAQAB",
+   "manifest_version": 3,
+   "name": "GoodLIB -Zlib & Anna's Archive Extension",
+   "options_ui": {
+      "open_in_tab": true,
+      "page": "options.html"
+   },
+   "permissions": [ "storage", "alarms" ],
+   "update_url": "https://clients2.google.com/service/update2/crx",
+   "version": "1.0.8"
+}
